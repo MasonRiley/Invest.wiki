@@ -1,0 +1,5 @@
+# Welcome to the Invest wiki!
+
+[An introduction to markdown can be found here](https://opensource.com/article/19/9/introduction-markdown)
+
+Let's learn how to make money!
