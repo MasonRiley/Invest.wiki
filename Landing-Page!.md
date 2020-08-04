@@ -4,4 +4,4 @@
 
 Let's learn how to make money!
 
-Find a list of keywords [here]()
+Find a list of keywords [here](https://github.com/MasonRiley/Invest/wiki/Keywords)
